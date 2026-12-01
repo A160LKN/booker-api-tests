@@ -1,10 +1,19 @@
 # Booker API Tests
 
-[![API tests](https://github.com/A160LKN/booker-api-tests/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/A160LKN/booker-api-tests/actions/workflows/tests.yml)
+[![API tests](https://github.com/A160LKN/booker-api-tests/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/A160LKN/booker-api-tests/actions/workflows/tests.yml) [![License: MIT](https://img.shields.io/badge/license-MIT-3d5f8a)](LICENSE)
+
+[EN](README.en.md)
 
 Автотесты REST API учебного сервиса бронирования отелей [Restful Booker](https://restful-booker.herokuapp.com/apidoc/index.html).
 
 **Allure-отчёт последнего прогона:** https://a160lkn.github.io/booker-api-tests/
+
+## О проекте
+
+- **Назначение:** автотесты публичного REST API бронирования.
+- **Какую задачу решает:** показать полный цикл API-тестирования внешнего сервиса: функциональные проверки, контракты, авторизацию и отчётность.
+- **Для кого:** QA-инженеры, осваивающие тестирование API.
+- **Статус:** завершён; прогон в CI с публикацией Allure-отчёта.
 
 ## Стек
 
@@ -119,3 +128,9 @@ npx newman run postman/booker.postman_collection.json
 # Allure-отчёт
 allure serve allure-results
 ```
+
+## Авторство и лицензия
+
+© 2026 Айбол Казбаев. Исходный код открыт по лицензии MIT ([LICENSE](LICENSE)): его можно использовать, изменять и распространять при сохранении уведомления об авторских правах. Название проекта и его оформление лицензией не передаются.
+
+Вопросы и предложения — [aibolkazbayev@gmail.com](mailto:aibolkazbayev@gmail.com) · [LinkedIn](https://www.linkedin.com/in/aibolkazbayev/). Об уязвимостях — по [политике безопасности](https://github.com/A160LKN/.github/blob/main/SECURITY.md).
