@@ -89,7 +89,7 @@ Tests for the last bug are marked `xfail`: the run stays green while the report 
 - **unique test data**: the API is shared by everyone, so each booking gets a unique name;
 - the token is requested **once** per run (`scope="session"`);
 - every request and response is **attached to the Allure report**;
-- **CI on GitHub Actions**: pytest and the Postman collection on every change and daily on a schedule. The test stand is third-party and free, so in CI a test that fails because of the network or a 5xx from the stand is retried up to twice; logic failures are not retried.
+- **CI on GitHub Actions**: pytest and the Postman collection on every change and weekly on a schedule. The test stand is third-party and free, so in CI a test that fails because of the network or a 5xx from the stand is retried up to twice; logic failures are not retried.
 
 ## Structure
 
